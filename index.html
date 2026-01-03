@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Sweet Crumb | Bakery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-theme">
+    <header>
+        <nav>
+            <div class="logo">The Sweet Crumb</div>
+            <ul>
+                <li><a href="index.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button id="theme-toggle">Toggle Theme</button>
+            <div class="cart-box">Cart: <span id="cart-count">0</span></div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="welcome-section">
+            <h2 id="greeting"></h2>
+            <p id="current-date"></p>
+        </section>
+
+        <section class="product-grid">
+            <div class="product-card">
+                <img src="images/cake.jpg" alt="Chocolate Cake">
+                <h3>Chocolate Fudge Cake</h3>
+                <p>Rich and moist dark chocolate.</p>
+                <p class="price">$15.00</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
